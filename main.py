@@ -45,7 +45,12 @@ KOMUTLAR = {
     "open browser": TARAYICI,
     "open a browser": TARAYICI,
     "open steam": ["steam"],
+    "close steam": ["pkill steam"],
     "open code": ["code"],
+    "open a code": ["code"],
+    "open the code": ["code"],
+    "close the code": ["code"],
+    "close code": ["code"],
     "ram": ["free", "-h"],
     "memory": ["free", "-h"],
     "disk": ["df", "-h", "/"],
@@ -63,6 +68,9 @@ KOMUTLAR = {
     "open spotify": ["spotify"],
     "open a spotify": ["spotify"],
     "open the spotify": ["spotify"],
+    "close spotify": ["pkill spotify"],
+    "close the spotify": ["pkill spotify"],
+    "clear": ["clear"],
 }
 
 
